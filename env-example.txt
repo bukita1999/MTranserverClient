@@ -1,0 +1,8 @@
+# MTran Client 环境变量配置
+# 复制此文件为 .env 并根据需要修改
+
+# MTranServer 服务器地址
+MTRAN_SERVER_URL=http://192.168.147.49:8989
+
+# API Token (如果服务器需要认证)
+# MTRAN_API_TOKEN=your_api_token_here
